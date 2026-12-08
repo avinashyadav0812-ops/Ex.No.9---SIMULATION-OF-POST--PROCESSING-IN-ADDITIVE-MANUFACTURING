@@ -1,6 +1,6 @@
-# Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
+# Ex.No.7  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE:08.12.2026 
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -10,26 +10,56 @@
 
 ## PROCEDURE:
 
-## Procedure for support removal
-### 1.	Select support removal from the list.
-### 2.	All the parts related to support removal are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+## Procedure for Support Removal
+
+### Step 1:
+Choose the **Support Removal** option from the available list.
+
+### Step 2:
+All the components associated with the support removal process will be displayed on the screen.
+
+### Step 3:
+Select each component one by one by following the specified order.
+
+### Step 4:
+The first selected component will appear in the empty workspace on the left side of the screen.
+
+### Step 5:
+If the components are selected in the wrong order, a pop-up notification will appear indicating the name of the next component to be selected.
 
 ## Procedure for UV Curing
-### 1.	Select UV curing from the list.
-### 2.	All the parts related to UV curing are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part will be selected then it will open in the blank space on the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## Procedure for heat treatment
-### 1.	Select heat treatment from the list.
-### 2.	All the parts related to heat treatment are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### Step 1:
+Select the **UV Curing** option from the displayed menu.
+
+### Step 2:
+The screen will display all the components required for the UV curing process.
+
+### Step 3:
+Choose the components sequentially according to the given instructions.
+
+### Step 4:
+After selecting the initial component, it will be displayed in the blank workspace on the left-hand side of the screen.
+
+### Step 5:
+If an incorrect component is chosen, the system will generate a pop-up message displaying the name of the correct component to be selected.
+
+## Procedure for Heat Treatment
+
+### Step 1:
+Click on the **Heat Treatment** option from the available list.
+
+### Step 2:
+All the components related to the heat treatment process will appear on the screen.
+
+### Step 3:
+Select the required components in the order specified by the application.
+
+### Step 4:
+The first chosen component will be placed in the empty workspace on the left side of the interface.
+
+### Step 5:
+If the selection order is incorrect, a notification will appear on the screen indicating which component must be selected next.
 
 ## OUTPUT :
 
@@ -47,8 +77,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name: Avinash S
+### Register Number: 26016500
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
