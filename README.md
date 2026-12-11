@@ -9,57 +9,21 @@
 ### System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-
-## Procedure for Support Removal
-
-### Step 1:
-Choose the **Support Removal** option from the available list.
-
-### Step 2:
-All the components associated with the support removal process will be displayed on the screen.
-
-### Step 3:
-Select each component one by one by following the specified order.
-
-### Step 4:
-The first selected component will appear in the empty workspace on the left side of the screen.
-
-### Step 5:
-If the components are selected in the wrong order, a pop-up notification will appear indicating the name of the next component to be selected.
-
-## Procedure for UV Curing
-
-### Step 1:
-Select the **UV Curing** option from the displayed menu.
-
-### Step 2:
-The screen will display all the components required for the UV curing process.
-
-### Step 3:
-Choose the components sequentially according to the given instructions.
-
-### Step 4:
-After selecting the initial component, it will be displayed in the blank workspace on the left-hand side of the screen.
-
-### Step 5:
-If an incorrect component is chosen, the system will generate a pop-up message displaying the name of the correct component to be selected.
-
-## Procedure for Heat Treatment
-
-### Step 1:
-Click on the **Heat Treatment** option from the available list.
-
-### Step 2:
-All the components related to the heat treatment process will appear on the screen.
-
-### Step 3:
-Select the required components in the order specified by the application.
-
-### Step 4:
-The first chosen component will be placed in the empty workspace on the left side of the interface.
-
-### Step 5:
-If the selection order is incorrect, a notification will appear on the screen indicating which component must be selected next.
+##  1. Procedure for Support Removal
+###  1. Open the Additive Manufacturing Post-Processing simulation module and select Support Removal from the main menu.
+###  2. Load the 3D-printed part model containing support structures into the workspace.
+###  3. Select the dissolve/chemical bath tank or mechanical removal tool in sequence.
+###  4. Run the simulation to dissolve or detach the support material until only the final geometry remains.
+##  2. Procedure for UV Curing
+###  1. Select UV Curing from the process list.
+###  2. Load the cleaned resin-based 3D-printed part into the workspace.
+###  3. Select the UV Curing Machine and place the part inside the curing chamber.
+###  4. Set the exposure parameters and run the simulation to solidify and strengthen the final product.
+###  3. Procedure for Heat Treatment
+##  1. Select Heat Treatment from the process list.
+###  2. Load the 3D-printed metal/polymer part into the workspace.
+###  3. Select the Heat Treatment Oven, place the part inside, and close the chamber door.
+###  4. Run the thermal cycle simulation to relieve internal stresses and improve mechanical properties.
 
 ## OUTPUT :
 
